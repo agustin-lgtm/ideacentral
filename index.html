@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Idea Central · Wedding Planners · Bodas en todo México</title>
+<meta name="description" content="Idea Central México · Wedding planners con cobertura nacional. CDMX, Riviera Maya, San Miguel, Valle de Bravo, Mérida y más. Servicios desde $50,000.">
+<meta property="og:title" content="Idea Central · Wedding Planners · Todo México">
+<meta property="og:description" content="Convertimos todo lo que soñaste en realidad — alrededor de todo México. Bodas, XV años y eventos sociales premium.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1a2e44;
+  --navy-deep:#0e1a28;
+  --navy-soft:#2c4566;
+  --champagne:#c8a878;
+  --champagne-soft:#dec898;
+  --champagne-deep:#8a6f43;
+  --ivory:#f3ebda;
+  --ivory-soft:#faf3e3;
+  --cream:#fcf6e9;
+  --pearl:#e9dec8;
+  --paper:#fefaee;
+  --dusty:#c08a86;
+  --gold:#a88848;
+  --ink:#0d1219;
+  --ink-soft:#1f2632;
+  --ink-mute:#5f6878;
+  --line:rgba(13,18,25,.12);
+  --line-strong:rgba(13,18,25,.22);
+  --shadow-sm:0 6px 18px rgba(13,18,25,.08);
+  --shadow-md:0 22px 50px -12px rgba(13,18,25,.22);
+  --shadow-lg:0 40px 90px -22px rgba(13,18,25,.34);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01"}
+a{color:inherit;text-decoration:none;transition:color .2s}
+.container{max-width:1280px;margin:0 auto;padding:0 32px}
+.container-narrow{max-width:940px;margin:0 auto;padding:0 32px}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--champagne-deep)}
+.divider-line{display:inline-block;width:30px;height:1px;background:currentColor;vertical-align:middle;margin:0 12px;opacity:.5}
+
+/* Announce */
+.announce{background:var(--navy-deep);color:var(--ivory);text-align:center;padding:9px 16px;font-size:11.5px;font-family:'JetBrains Mono',monospace;letter-spacing:.24em;text-transform:uppercase}
+.announce strong{color:var(--champagne-soft);font-weight:500}
+.announce .sep{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--champagne);vertical-align:middle;margin:0 12px}
+
+/* Topbar */
+.topbar{position:sticky;top:0;left:0;right:0;z-index:100;background:rgba(254,250,238,.9);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 32px;max-width:1280px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{width:48px;height:48px;border-radius:0;background:var(--navy-deep);display:grid;place-items:center;color:var(--ivory);font-family:'Fraunces';font-style:italic;font-weight:500;font-size:22px;letter-spacing:-.02em;border:1px solid var(--navy);position:relative}
+.logo-mark::after{content:"";position:absolute;inset:3px;border:1px solid rgba(200,168,120,.35)}
+.logo-text{font-family:'Fraunces';font-weight:500;font-size:22px;letter-spacing:-.005em;color:var(--ink);line-height:1}
+.logo-text small{display:block;font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.32em;color:var(--ink-mute);font-weight:500;margin-top:6px;text-transform:uppercase}
+nav.main{display:flex;gap:30px;align-items:center}
+nav.main a{font-size:13.5px;font-weight:500;color:var(--ink-soft);letter-spacing:.04em}
+nav.main a:hover{color:var(--champagne-deep)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:0;font-weight:600;font-size:12px;letter-spacing:.2em;transition:.2s;cursor:pointer;text-transform:uppercase;font-family:'JetBrains Mono',monospace}
+.btn-primary{background:var(--navy-deep);color:var(--ivory);border:1px solid var(--navy-deep)}
+.btn-primary:hover{background:transparent;color:var(--ink)}
+.btn-champagne{background:var(--champagne);color:#fff;border:1px solid var(--champagne)}
+.btn-champagne:hover{background:var(--navy-deep);border-color:var(--navy-deep)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line-strong)}
+.btn-ghost:hover{background:var(--navy-deep);color:var(--ivory);border-color:var(--navy-deep)}
+.btn-ig{background:#000;color:#fff;border:1px solid #000}
+.btn-ig:hover{background:transparent;color:var(--ink)}
+
+/* Hero */
+.hero{padding:90px 0 100px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-220px;right:-180px;width:680px;height:680px;background:radial-gradient(circle,rgba(222,200,152,.4) 0%,transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-160px;left:-100px;width:480px;height:480px;background:radial-gradient(circle,rgba(44,69,102,.16) 0%,transparent 65%);pointer-events:none}
+.hero .container{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.hero h1{font-family:'Fraunces';font-weight:400;font-size:clamp(48px,6.4vw,92px);line-height:.96;letter-spacing:-.025em;color:var(--ink);margin:24px 0 28px}
+.hero h1 em{font-style:italic;color:var(--champagne-deep);font-weight:500}
+.hero .sub{font-size:18.5px;color:var(--ink-soft);max-width:540px;line-height:1.75;margin-bottom:38px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:50px}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:34px;border-top:1px solid var(--line)}
+.meta-num{font-family:'Fraunces';font-style:italic;font-size:44px;font-weight:500;color:var(--champagne-deep);letter-spacing:-.022em;line-height:1}
+.meta-num sup{font-size:18px;color:var(--champagne);margin-left:2px;font-weight:500}
+.meta-lbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute);margin-top:10px;font-weight:500;line-height:1.5}
+
+.hero-visual{position:relative;aspect-ratio:4/5;border-radius:0;overflow:hidden;background:linear-gradient(160deg,var(--navy) 0%,var(--navy-deep) 60%,var(--ink) 100%);box-shadow:var(--shadow-lg);border:1px solid var(--navy)}
+.hero-visual::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 22%,rgba(222,200,152,.28) 0%,transparent 55%),radial-gradient(circle at 22% 80%,rgba(192,138,134,.16) 0%,transparent 60%),radial-gradient(2px 2px at 25% 30%,rgba(255,255,255,.4) 0%,transparent 100%),radial-gradient(1.5px 1.5px at 65% 55%,rgba(255,255,255,.3) 0%,transparent 100%)}
+.hero-visual-content{position:absolute;inset:0;padding:50px 42px;display:flex;flex-direction:column;justify-content:space-between;color:var(--ivory)}
+.hv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.hv-badge{background:rgba(243,235,218,.12);backdrop-filter:blur(10px);padding:10px 18px;border-radius:0;font-family:'JetBrains Mono';font-size:10px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:var(--ivory);border:1px solid rgba(243,235,218,.18)}
+.hv-cities-tag{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.18em;color:var(--champagne-soft);font-weight:500;text-transform:uppercase;text-align:right;line-height:1.6}
+.hv-cities-tag b{display:block;font-family:'Fraunces';font-style:italic;font-size:16px;color:var(--champagne-soft);font-weight:500;letter-spacing:-.005em;margin-bottom:4px}
+.hv-monogram{position:absolute;top:50%;left:50%;transform:translate(-50%,-55%);font-family:'Fraunces';font-size:320px;line-height:.6;color:rgba(222,200,152,.14);letter-spacing:-.04em;pointer-events:none;font-weight:500;font-style:italic}
+.hv-bottom{position:relative;z-index:1}
+.hv-bottom h3{font-family:'Fraunces';font-size:38px;font-weight:400;line-height:1.06;letter-spacing:-.015em;margin-bottom:14px;font-style:italic}
+.hv-bottom h3 em{font-style:normal;color:var(--champagne-soft);font-weight:500}
+.hv-bottom p{font-size:14px;color:rgba(243,235,218,.78);line-height:1.7;max-width:340px}
+.hv-line{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding-top:24px;border-top:1px solid rgba(243,235,218,.16);font-family:'JetBrains Mono';font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne-soft);font-weight:500}
+.hv-line strong{color:var(--ivory);font-weight:500}
+
+/* Manifesto */
+.manifesto{padding:140px 0;background:var(--navy-deep);color:var(--ivory);position:relative;overflow:hidden;text-align:center}
+.manifesto::before{content:"";position:absolute;top:50%;left:50%;width:1100px;height:1100px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(200,168,120,.18) 0%,transparent 50%);pointer-events:none}
+.manifesto .container-narrow{position:relative;z-index:1}
+.manifesto .eyebrow{color:var(--champagne-soft)}
+.manifesto h2{font-family:'Fraunces';font-weight:400;font-style:italic;font-size:clamp(38px,5vw,66px);line-height:1.16;letter-spacing:-.018em;margin:26px auto 30px;max-width:840px}
+.manifesto h2 em{font-style:normal;color:var(--champagne-soft);font-weight:500}
+.manifesto p.lead{font-size:18px;line-height:1.78;color:rgba(243,235,218,.78);max-width:660px;margin:0 auto}
+.manifesto-sign{display:inline-flex;align-items:center;gap:16px;margin-top:40px;padding:14px 28px;border:1px solid rgba(200,168,120,.4);font-family:'JetBrains Mono';font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--champagne-soft);font-weight:600}
+
+/* Section base */
+.section{padding:130px 0}
+.section-head{max-width:820px;margin-bottom:60px}
+.section-head h2{font-family:'Fraunces';font-weight:400;font-size:clamp(38px,4.8vw,62px);line-height:1.04;letter-spacing:-.025em;margin:16px 0 22px;color:var(--ink)}
+.section-head h2 em{font-style:italic;color:var(--champagne-deep);font-weight:500}
+.section-head p{font-size:17.5px;color:var(--ink-soft);max-width:640px;line-height:1.75}
+
+/* Servicios / Paquetes */
+.servicios{background:var(--ivory)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc-card{background:var(--paper);border:1px solid var(--line);padding:42px 36px;transition:.3s;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.svc-card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--champagne);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.svc-card.featured{background:var(--navy-deep);color:var(--ivory);border-color:var(--navy-deep);transform:scale(1.03)}
+.svc-card.featured:hover{transform:scale(1.03) translateY(-5px)}
+.svc-card.featured::before{background:var(--champagne-soft)}
+.svc-card.featured::after{content:"Más solicitado";position:absolute;top:-1px;right:24px;background:var(--champagne);color:var(--navy-deep);font-family:'JetBrains Mono';font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;padding:8px 14px}
+.svc-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:var(--champagne)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-card .num{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--champagne-deep);font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.svc-card.featured .num{color:var(--champagne-soft)}
+.svc-card .num::after{content:"";flex:1;height:1px;background:var(--line)}
+.svc-card.featured .num::after{background:rgba(243,235,218,.18)}
+.svc-card h3{font-family:'Fraunces';font-size:32px;font-weight:500;letter-spacing:-.018em;margin-bottom:14px;color:var(--ink);line-height:1.05;font-style:italic}
+.svc-card.featured h3{color:#fff}
+.svc-card .lead{font-size:14.5px;color:var(--ink-soft);line-height:1.75;margin-bottom:24px}
+.svc-card.featured .lead{color:rgba(243,235,218,.85)}
+.svc-card ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:28px;flex:1;padding-top:20px;border-top:1px solid var(--line)}
+.svc-card.featured ul{border-top-color:rgba(243,235,218,.18)}
+.svc-card li{font-size:14px;color:var(--ink);padding-left:22px;position:relative;line-height:1.55}
+.svc-card.featured li{color:rgba(243,235,218,.92)}
+.svc-card li::before{content:"✓";position:absolute;left:0;top:0;color:var(--champagne-deep);font-weight:700;font-size:13px}
+.svc-card.featured li::before{color:var(--champagne-soft)}
+.svc-card .from-row{padding-top:22px;border-top:1px solid var(--line)}
+.svc-card.featured .from-row{border-top-color:rgba(243,235,218,.18)}
+.svc-card .from{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);font-weight:500;display:block;margin-bottom:4px}
+.svc-card.featured .from{color:rgba(243,235,218,.6)}
+.svc-card .price{font-family:'Fraunces';font-style:italic;font-size:34px;font-weight:600;color:var(--ink);letter-spacing:-.022em;line-height:1}
+.svc-card.featured .price{color:var(--champagne-soft)}
+.svc-card .price small{font-family:'JetBrains Mono';font-size:11px;color:var(--ink-mute);font-weight:500;letter-spacing:.12em;margin-left:4px;font-style:normal;text-transform:uppercase}
+.svc-card.featured .price small{color:rgba(243,235,218,.6)}
+
+/* Cobertura nacional */
+.cobertura{background:linear-gradient(165deg,var(--pearl) 0%,var(--ivory) 100%);position:relative;overflow:hidden}
+.cobertura::before{content:"";position:absolute;top:-100px;left:-100px;width:520px;height:520px;background:radial-gradient(circle,rgba(222,200,152,.4) 0%,transparent 60%);pointer-events:none}
+.cobertura-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center;position:relative;z-index:1}
+.cobertura-content h2{font-family:'Fraunces';font-weight:400;font-size:clamp(36px,4.6vw,58px);line-height:1.04;letter-spacing:-.02em;color:var(--ink);margin:14px 0 22px}
+.cobertura-content h2 em{font-style:italic;color:var(--champagne-deep);font-weight:500}
+.cobertura-content p{font-size:17px;color:var(--ink-soft);line-height:1.75;margin-bottom:30px;max-width:480px}
+.cities-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.city-item{display:flex;align-items:center;gap:14px;padding:18px 22px;background:var(--paper);border:1px solid var(--line);transition:.25s}
+.city-item:hover{border-color:var(--champagne);transform:translateX(4px);background:var(--ivory-soft)}
+.city-item .num-mini{font-family:'Fraunces';font-style:italic;font-size:28px;color:var(--champagne-deep);font-weight:600;letter-spacing:-.018em;line-height:1;min-width:30px}
+.city-item .info b{display:block;font-family:'Fraunces';font-size:18px;color:var(--ink);font-weight:500;letter-spacing:-.005em;line-height:1.1;font-style:italic}
+.city-item .info span{font-family:'JetBrains Mono';font-size:10.5px;color:var(--ink-mute);letter-spacing:.12em;text-transform:uppercase;font-weight:500;margin-top:3px;display:block}
+
+/* Eventos types */
+.eventos{background:var(--cream)}
+.ev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ev-card{background:var(--paper);border:1px solid var(--line);padding:38px 32px;transition:.3s;display:flex;flex-direction:column}
+.ev-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--champagne)}
+.ev-card .tag{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne-deep);font-weight:600;margin-bottom:14px;display:block}
+.ev-card h3{font-family:'Fraunces';font-size:28px;font-weight:500;letter-spacing:-.012em;margin-bottom:12px;color:var(--ink);line-height:1.1;font-style:italic}
+.ev-card p{font-size:14.5px;color:var(--ink-soft);line-height:1.7;margin-bottom:22px;flex:1}
+.ev-card ul{list-style:none;display:flex;flex-direction:column;gap:8px;padding-top:18px;border-top:1px solid var(--line)}
+.ev-card li{font-family:'JetBrains Mono';font-size:11.5px;color:var(--ink);letter-spacing:.06em}
+.ev-card li b{color:var(--champagne-deep);font-weight:600}
+
+/* Proceso */
+.proceso{background:var(--navy-deep);color:var(--ivory);position:relative;overflow:hidden}
+.proceso::before{content:"";position:absolute;top:-100px;right:-100px;width:520px;height:520px;background:radial-gradient(circle,rgba(200,168,120,.18) 0%,transparent 60%);pointer-events:none}
+.proceso::after{content:"";position:absolute;bottom:-150px;left:-120px;width:480px;height:480px;background:radial-gradient(circle,rgba(44,69,102,.4) 0%,transparent 60%);pointer-events:none}
+.proceso .container{position:relative;z-index:1}
+.proceso .section-head h2{color:#fff}
+.proceso .section-head h2 em{color:var(--champagne-soft)}
+.proceso .section-head p{color:rgba(243,235,218,.7)}
+.proceso .eyebrow{color:var(--champagne-soft)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:60px}
+.step{padding:38px 28px 32px;background:rgba(243,235,218,.04);border:1px solid rgba(243,235,218,.12);backdrop-filter:blur(6px);transition:.25s}
+.step:hover{transform:translateY(-4px);border-color:var(--champagne);background:rgba(243,235,218,.06)}
+.step .step-num{font-family:'Fraunces';font-style:italic;font-size:62px;line-height:.7;color:var(--champagne-soft);font-weight:500;letter-spacing:-.04em;margin-bottom:18px}
+.step .label{font-family:'JetBrains Mono';font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne-soft);font-weight:600;margin-bottom:14px;display:block}
+.step h4{font-family:'Fraunces';font-weight:500;font-size:22px;margin-bottom:12px;letter-spacing:-.012em;color:#fff;font-style:italic}
+.step p{font-size:13.5px;color:rgba(243,235,218,.72);line-height:1.7}
+
+/* Stats / Track Record */
+.stats{background:var(--ivory-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;padding:50px 0}
+.stat-item{text-align:center;padding:20px}
+.stat-item .num{font-family:'Fraunces';font-style:italic;font-size:72px;font-weight:600;color:var(--champagne-deep);letter-spacing:-.04em;line-height:.9;margin-bottom:10px}
+.stat-item .num sup{font-size:28px;color:var(--champagne);font-weight:500;margin-left:4px}
+.stat-item .label{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);font-weight:600;line-height:1.5}
+
+/* FAQ */
+.faq{background:var(--paper)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.faq-item{background:var(--cream);border:1px solid var(--line);padding:30px 32px;transition:.2s}
+.faq-item:hover{border-color:var(--champagne);transform:translateX(3px)}
+.faq-item .q{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:14px}
+.faq-item .q-num{font-family:'JetBrains Mono';font-size:11px;letter-spacing:.24em;color:var(--champagne-deep);font-weight:600;text-transform:uppercase;flex-shrink:0}
+.faq-item h4{font-family:'Fraunces';font-size:22px;font-weight:500;color:var(--ink);letter-spacing:-.012em;line-height:1.2;font-style:italic}
+.faq-item p{font-size:14.5px;color:var(--ink-soft);line-height:1.7}
+
+/* Contacto */
+.contacto{background:linear-gradient(165deg,var(--pearl) 0%,var(--cream) 100%);padding:130px 0;position:relative;overflow:hidden}
+.contacto::before{content:"";position:absolute;top:-200px;right:-180px;width:560px;height:560px;background:radial-gradient(circle,rgba(222,200,152,.45) 0%,transparent 60%)}
+.contacto .container{position:relative;z-index:1}
+.contacto-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start}
+.v-block{margin-bottom:28px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.v-block:last-child{border-bottom:none}
+.v-block .lbl{font-family:'JetBrains Mono';font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne-deep);font-weight:600;margin-bottom:10px}
+.v-block .val{font-family:'Fraunces';font-size:26px;font-weight:500;color:var(--ink);letter-spacing:-.008em;line-height:1.3;font-style:italic}
+.v-block .val.small{font-size:15px;font-family:'Inter';font-style:normal;font-weight:400;color:var(--ink-soft);margin-top:6px;line-height:1.6}
+.contacto-card{background:var(--paper);border:1px solid var(--line);padding:46px;box-shadow:var(--shadow-md)}
+.contacto-card h3{font-family:'Fraunces';font-style:italic;font-size:32px;font-weight:500;color:var(--ink);margin-bottom:14px;letter-spacing:-.015em}
+.contacto-card p{color:var(--ink-soft);font-size:15px;line-height:1.7;margin-bottom:30px}
+.contacto-card .btn{width:100%;justify-content:center;padding:16px;font-size:12px;margin-bottom:10px}
+.contacto-card .side-note{font-size:13px;margin-top:18px;color:var(--ink-mute);line-height:1.6;text-align:center;font-family:'JetBrains Mono';letter-spacing:.06em}
+
+/* Footer */
+footer{background:var(--navy-deep);color:rgba(243,235,218,.7);padding:80px 0 32px}
+.foot-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:48px;margin-bottom:54px}
+footer h5{color:var(--ivory);font-family:'Fraunces';font-size:18px;font-weight:500;margin-bottom:18px;letter-spacing:-.005em;font-style:italic}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+footer a{font-size:14px;color:rgba(243,235,218,.55)}
+footer a:hover{color:var(--champagne-soft)}
+.foot-bot{border-top:1px solid rgba(243,235,218,.12);padding-top:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;font-size:13px;align-items:center}
+.foot-bot-left{font-family:'Fraunces';font-style:italic;font-size:22px;color:var(--ivory);line-height:1;font-weight:500}
+.foot-bot-right{font-family:'JetBrains Mono';color:rgba(243,235,218,.5);font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+
+.ig-float{position:fixed;bottom:24px;right:24px;z-index:90;width:62px;height:62px;border-radius:50%;background:linear-gradient(45deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%);display:grid;place-items:center;box-shadow:0 14px 32px rgba(220,39,67,.4);animation:pulse-ig 2.4s infinite}
+@keyframes pulse-ig{0%{box-shadow:0 0 0 0 rgba(220,39,67,.55),0 14px 32px rgba(220,39,67,.4)}70%{box-shadow:0 0 0 20px rgba(220,39,67,0),0 14px 32px rgba(220,39,67,.4)}100%{box-shadow:0 0 0 0 rgba(220,39,67,0),0 14px 32px rgba(220,39,67,.4)}}
+.ig-float svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:1080px){
+  .svc-grid{grid-template-columns:1fr;gap:22px}
+  .svc-card.featured{transform:scale(1)}
+  .svc-card.featured:hover{transform:translateY(-5px)}
+  .ev-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+  .faq-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr 1fr;gap:36px}
+}
+@media (max-width:900px){
+  .container,.container-narrow{padding:0 22px}
+  nav.main{display:none}
+  .hero{padding:64px 0 70px}
+  .hero-grid{grid-template-columns:1fr;gap:54px}
+  .hero-meta{grid-template-columns:repeat(2,1fr);gap:18px}
+  .meta-num{font-size:30px}
+  .ev-grid{grid-template-columns:1fr;gap:22px}
+  .steps{grid-template-columns:1fr 1fr;gap:18px}
+  .cobertura-grid,.contacto-grid{grid-template-columns:1fr;gap:50px}
+  .cities-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:24px}
+  .stat-item .num{font-size:54px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .section{padding:88px 0}
+  .manifesto,.cobertura,.proceso,.contacto{padding:88px 0}
+  .topbar-inner{padding:14px 22px}
+}
+@media (max-width:520px){
+  .steps,.foot-grid{grid-template-columns:1fr}
+  .hero-meta{grid-template-columns:1fr;gap:14px}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">
+  <strong>· IDEA CENTRAL ·</strong>
+  <span class="sep"></span>
+  Wedding Planners
+  <span class="sep"></span>
+  Cobertura nacional · Todo México
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">ic</div>
+      <div class="logo-text">Idea Central<small>WEDDING PLANNERS · MEXICO</small></div>
+    </a>
+    <nav class="main">
+      <a href="#servicios">Servicios</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#proceso">Proceso</a>
+    </nav>
+    <a class="btn btn-primary" href="https://instagram.com/ideacentral_bodas" target="_blank">
+      Cotizar
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Wedding Planners · Cobertura nacional<span class="divider-line"></span>HQ CDMX</span>
+        <h1>Convertimos lo que <em>soñaste</em> en realidad. En todo México.</h1>
+        <p class="sub">Wedding planners con cobertura nacional. Diseñamos y producimos bodas, XV años y eventos sociales desde CDMX hasta Riviera Maya, San Miguel, Valle de Bravo, Mérida y donde decidas casarte.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-champagne" href="https://instagram.com/ideacentral_bodas" target="_blank">Cotizar tu evento</a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+        </div>
+        <div class="hero-meta">
+          <div><div class="meta-num">8<sup>+</sup></div><div class="meta-lbl">Estados con presencia</div></div>
+          <div><div class="meta-num">6.9<sup>K</sup></div><div class="meta-lbl">Comunidad seguidora</div></div>
+          <div><div class="meta-num">541</div><div class="meta-lbl">Bodas documentadas</div></div>
+          <div><div class="meta-num">$50K<sup>+</sup></div><div class="meta-lbl">Desde · servicios completos</div></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hv-monogram">ic</div>
+        <div class="hero-visual-content">
+          <div class="hv-top">
+            <div class="hv-badge">Idea Central · Wedding Planners</div>
+            <div class="hv-cities-tag"><b>Cobertura</b>CDMX · Riviera Maya · SMA<br>Valle · Mérida · Más</div>
+          </div>
+          <div class="hv-bottom">
+            <h3>Donde tú elijas <em>casarte</em>, ahí estamos.</h3>
+            <p>HQ en Ciudad de México con equipo coordinador en los principales destinos de boda del país. Una sola estructura, una misma calidad.</p>
+            <div class="hv-line">
+              <span>● HQ CDMX · Operación nacional</span>
+              <strong>@ideacentral_bodas</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto">
+  <div class="container-narrow">
+    <span class="eyebrow">Filosofía</span>
+    <h2>Una boda no se planea desde un PDF de paquetes. Se diseña desde una <em>conversación</em>.</h2>
+    <p class="lead">Cada pareja llega con una idea — a veces clara, a veces difusa. Nuestro trabajo es traducir esa idea en un evento concreto, manejando las 200+ decisiones, contratos y proveedores que separan "lo que soñé" de "lo que pasó." Sin que tú tengas que perderte en el proceso.</p>
+    <div class="manifesto-sign">EST. CDMX · OPERACIÓN NACIONAL</div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="num">541<sup>+</sup></div>
+        <div class="label">Bodas documentadas</div>
+      </div>
+      <div class="stat-item">
+        <div class="num">8</div>
+        <div class="label">Estados con<br>operación</div>
+      </div>
+      <div class="stat-item">
+        <div class="num">6.9<sup>K</sup></div>
+        <div class="label">Comunidad activa</div>
+      </div>
+      <div class="stat-item">
+        <div class="num">50<sup>%</sup></div>
+        <div class="label">Anticipo · 50% final<br>semana del evento</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Servicios -->
+<section class="section servicios" id="servicios">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Paquetes</span>
+      <h2>Tres niveles de <em>servicio</em>.</h2>
+      <p>Desde la coordinación del día del evento hasta producción integral con diseño, contratos y dirección creativa completa. Todos con equipo propio, sin subcontratistas externos.</p>
+    </div>
+    <div class="svc-grid">
+
+      <div class="svc-card">
+        <span class="num">i / Coordinación</span>
+        <h3>Coordinación del día</h3>
+        <p class="lead">Tú organizas todo — nuestro equipo coordina la ejecución del día del evento. Desde el ensayo hasta cerrar el salón. Equipo de 2-3 personas presentes durante 10-12 horas.</p>
+        <ul>
+          <li>2 reuniones de transferencia previas</li>
+          <li>Cronograma operativo detallado</li>
+          <li>Coordinación de ensayo</li>
+          <li>Equipo de 2-3 personas en el evento</li>
+          <li>Plan de contingencia incluido</li>
+        </ul>
+        <div class="from-row">
+          <span class="from">Desde · From</span>
+          <div class="price">$50,000<small>MXN</small></div>
+        </div>
+      </div>
+
+      <div class="svc-card featured">
+        <span class="num">ii / Producción</span>
+        <h3>Producción integral</h3>
+        <p class="lead">El paquete completo. Desde la primera reunión hasta despedir al último invitado. Diseño, proveedores, contratos, logística, cronograma y dirección creativa — todo bajo nuestra dirección.</p>
+        <ul>
+          <li>Diseño conceptual completo</li>
+          <li>Selección y negociación de proveedores</li>
+          <li>Manejo de contratos y pagos</li>
+          <li>Cronograma maestro día por día</li>
+          <li>Equipo de 4-6 personas el día</li>
+          <li>Coordinación 6-12 meses antes</li>
+        </ul>
+        <div class="from-row">
+          <span class="from">Desde · From</span>
+          <div class="price">$180,000<small>MXN</small></div>
+        </div>
+      </div>
+
+      <div class="svc-card">
+        <span class="num">iii / Destination</span>
+        <h3>Destination wedding</h3>
+        <p class="lead">Bodas en cualquier destino de México. Coordinación remota con presencia en sitio los días previos y el día del evento. Manejamos invitados, hospedaje y proveedores locales.</p>
+        <ul>
+          <li>Coordinación remota + presencia en destino</li>
+          <li>Proveedores locales pre-seleccionados</li>
+          <li>Logística de invitados y hospedaje</li>
+          <li>Welcome dinner + brunch + after</li>
+          <li>Manejo de permisos locales</li>
+          <li>Fin de semana completo cubierto</li>
+        </ul>
+        <div class="from-row">
+          <span class="from">Desde · From</span>
+          <div class="price">$220,000<small>MXN</small></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Cobertura nacional -->
+<section class="section cobertura" id="cobertura">
+  <div class="container">
+    <div class="cobertura-grid">
+      <div class="cobertura-content">
+        <span class="eyebrow">Cobertura nacional</span>
+        <h2>Donde sea que decidas <em>casarte</em>.</h2>
+        <p>HQ en CDMX, con equipo coordinador propio en los principales destinos de bodas del país. No subcontratamos a wedding planners locales — nuestro equipo viaja contigo y opera con los mismos estándares que en cualquier evento en la capital.</p>
+        <p style="font-size:13px;color:var(--ink-mute);font-family:'JetBrains Mono';letter-spacing:.06em">8 estados con operación regular · Otras ciudades bajo solicitud</p>
+      </div>
+      <div class="cities-grid">
+        <div class="city-item">
+          <div class="num-mini">i</div>
+          <div class="info"><b>Ciudad de México</b><span>HQ · todos los venues</span></div>
+        </div>
+        <div class="city-item">
+          <div class="num-mini">ii</div>
+          <div class="info"><b>Riviera Maya</b><span>Tulum · Playa del Carmen</span></div>
+        </div>
+        <div class="city-item">
+          <div class="num-mini">iii</div>
+          <div class="info"><b>San Miguel de Allende</b><span>Centro histórico · haciendas</span></div>
+        </div>
+        <div class="city-item">
+          <div class="num-mini">iv</div>
+          <div class="info"><b>Valle de Bravo</b><span>Casas privadas · hoteles boutique</span></div>
+        </div>
+        <div class="city-item">
+          <div class="num-mini">v</div>
+          <div class="info"><b>Mérida &amp; Yucatán</b><span>Haciendas restauradas</span></div>
+        </div>
+        <div class="city-item">
+          <div class="num-mini">vi</div>
+          <div class="info"><b>Querétaro</b><span>Vinícolas · centro histórico</span></div>
+        </div>
+        <div class="city-item">
+          <div class="num-mini">vii</div>
+          <div class="info"><b>Guadalajara</b><span>Casas y haciendas tapatías</span></div>
+        </div>
+        <div class="city-item">
+          <div class="num-mini">viii</div>
+          <div class="info"><b>Monterrey</b><span>Salones y bodegas industriales</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Tipos eventos -->
+<section class="section eventos" id="eventos">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Tipos de eventos</span>
+      <h2>Más allá de la <em>boda</em>.</h2>
+      <p>El mismo equipo, los mismos estándares y la misma estructura de servicio aplicada a otros eventos sociales que merecen tratamiento profesional.</p>
+    </div>
+    <div class="ev-grid">
+
+      <div class="ev-card">
+        <span class="tag">Categoría 01</span>
+        <h3>Bodas</h3>
+        <p>Nuestro core. Bodas íntimas (30-80), gran formato (100-250) y destination en cualquier ciudad de México. Cualquier estilo, cualquier escala.</p>
+        <ul>
+          <li><b>Invitados</b> · 30 – 300</li>
+          <li><b>Anticipación</b> · 6 – 18 meses</li>
+          <li><b>Mejor paquete</b> · Producción integral</li>
+        </ul>
+      </div>
+
+      <div class="ev-card">
+        <span class="tag">Categoría 02</span>
+        <h3>XV años</h3>
+        <p>El día más importante para una quinceañera. Diseño con personalidad (no formato genérico), coordinación impecable y experiencia para invitados de todas las edades.</p>
+        <ul>
+          <li><b>Invitados</b> · 100 – 400</li>
+          <li><b>Anticipación</b> · 6 – 12 meses</li>
+          <li><b>Mejor paquete</b> · Producción integral</li>
+        </ul>
+      </div>
+
+      <div class="ev-card">
+        <span class="tag">Categoría 03</span>
+        <h3>Eventos sociales</h3>
+        <p>Aniversarios de matrimonio (10, 25, 50 años), cumpleaños especiales (40, 50, 60+), renovación de votos. Eventos que merecen producción al nivel de una boda.</p>
+        <ul>
+          <li><b>Invitados</b> · 50 – 200</li>
+          <li><b>Anticipación</b> · 3 – 8 meses</li>
+          <li><b>Mejor paquete</b> · Coordinación o Producción</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Proceso -->
+<section class="section proceso" id="proceso">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Proceso</span>
+      <h2>Cuatro fases, <em>cero sorpresas</em>.</h2>
+      <p>Esquema de pagos transparente (50% anticipo + 50% una semana antes del evento). Documentación completa en cada etapa. Reuniones de seguimiento mensuales.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="label">Fase 01</span>
+        <div class="step-num">i</div>
+        <h4>Reunión inicial</h4>
+        <p>Conversación con la pareja para entender visión, presupuesto, fecha tentativa y expectativas. Sin compromiso.</p>
+      </div>
+      <div class="step">
+        <span class="label">Fase 02</span>
+        <div class="step-num">ii</div>
+        <h4>Propuesta personalizada</h4>
+        <p>Plan completo de producción con cronograma, paquete recomendado y presupuesto estimado. Te lo entregamos en 5-7 días.</p>
+      </div>
+      <div class="step">
+        <span class="label">Fase 03</span>
+        <div class="step-num">iii</div>
+        <h4>Contrato &amp; anticipo</h4>
+        <p>Con contrato firmado y 50% de anticipo arrancamos formalmente. Asignamos coordinador principal y arranca el cronograma.</p>
+      </div>
+      <div class="step">
+        <span class="label">Fase 04</span>
+        <div class="step-num">iv</div>
+        <h4>Producción &amp; evento</h4>
+        <p>Pago final una semana antes. Equipo completo en sitio el día del evento — tú vives la celebración.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que más <em>preguntan</em>.</h2>
+      <p>Dudas más comunes de las parejas que llegan a su primera reunión. Si tu pregunta no está aquí, mándanos un DM.</p>
+    </div>
+    <div class="faq-grid">
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">01</span><h4>¿Cuánto cuestan sus paquetes?</h4></div>
+        <p>Coordinación desde $50,000 MXN. Producción integral desde $180,000. Destination desde $220,000 + viáticos. Cotización exacta tras primera reunión y conociendo escala del evento.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">02</span><h4>¿Esquema de pago?</h4></div>
+        <p>50% de anticipo al firmar contrato (bloquea fecha y arranca producción). 50% restante una semana antes del evento. Todos los pagos por transferencia con factura fiscal.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">03</span><h4>¿Operan fuera de las 8 ciudades?</h4></div>
+        <p>Sí, bajo solicitud. Las 8 listadas son donde tenemos operación regular y equipo local establecido. Otras ciudades requieren cotización con viáticos extra.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">04</span><h4>¿Cuándo empezar a contratar?</h4></div>
+        <p>Producción integral: 9-14 meses antes. Destination: 12-18 meses. Coordinación del día: mínimo 6-8 semanas. Para temporada alta (octubre-diciembre) recomendamos +50% de anticipación.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">05</span><h4>¿Cobran extra por destination?</h4></div>
+        <p>El paquete destination ya incluye viáticos del equipo principal. Si requieres equipo extendido por escala del evento, se cotiza aparte. Transparente desde el primer presupuesto.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q"><span class="q-num">06</span><h4>¿Trabajan con cualquier proveedor?</h4></div>
+        <p>Tenemos red preferente de proveedores que hemos validado en eventos previos (catering, flores, foto, video, música). Si tienes alguno propio, también lo integramos al cronograma.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section class="contacto">
+  <div class="container">
+    <div class="contacto-grid">
+      <div>
+        <span class="eyebrow">Agenda reunión inicial</span>
+        <h2 style="font-family:'Fraunces';font-size:clamp(36px,4.4vw,56px);font-weight:400;line-height:1.04;letter-spacing:-.022em;margin:14px 0 32px;color:var(--ink)">Hablemos de tu <em style="font-style:italic;color:var(--champagne-deep);font-weight:500">evento</em>.</h2>
+
+        <div class="v-block">
+          <div class="lbl">Instagram · DM principal</div>
+          <div class="val">@ideacentral_bodas</div>
+          <div class="val small">6.9K comunidad · 541 bodas documentadas</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Headquarters</div>
+          <div class="val">Ciudad de México</div>
+          <div class="val small">Operación con cobertura nacional</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Cobertura</div>
+          <div class="val">8 estados + bajo solicitud</div>
+          <div class="val small">CDMX · Riviera Maya · SMA · Valle · Mérida · Querétaro · Guadalajara · Monterrey</div>
+        </div>
+        <div class="v-block">
+          <div class="lbl">Esquema de pago</div>
+          <div class="val">50% anticipo + 50% final</div>
+          <div class="val small">Pago final una semana antes del evento · factura fiscal</div>
+        </div>
+      </div>
+
+      <div class="contacto-card">
+        <h3>Reunión inicial sin costo</h3>
+        <p>Mándanos por DM: fecha tentativa de la boda o evento, ciudad o destino, número aproximado de invitados y tipo de servicio que buscas. Te respondemos en menos de 48 horas para agendar reunión.</p>
+        <a class="btn btn-ig" href="https://instagram.com/ideacentral_bodas" target="_blank">DM en Instagram</a>
+        <a class="btn btn-champagne" href="https://www.bodas.com.mx/wedding-planner/idea-central--e130183" target="_blank">Ver perfil Bodas.com.mx</a>
+        <div class="side-note">Respuesta &lt; 48h · Reunión inicial sin compromiso</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
+          <div style="width:48px;height:48px;background:var(--champagne);display:grid;place-items:center;color:var(--navy-deep);font-family:'Fraunces';font-style:italic;font-size:22px;font-weight:500">ic</div>
+          <div style="font-family:'Fraunces';font-weight:500;font-size:22px;color:var(--ivory);line-height:1">Idea Central<small style="display:block;font-family:'JetBrains Mono';font-size:9.5px;letter-spacing:.32em;color:rgba(243,235,218,.45);font-weight:500;margin-top:6px;text-transform:uppercase">WEDDING PLANNERS · MEXICO</small></div>
+        </div>
+        <p style="font-size:14px;line-height:1.7;max-width:340px;color:rgba(243,235,218,.55);margin-top:14px">Wedding planners con cobertura nacional. HQ en Ciudad de México, equipo en 8 estados. Convertimos lo que soñaste en realidad — en todo México.</p>
+      </div>
+      <div>
+        <h5>Servicios</h5>
+        <ul>
+          <li><a href="#servicios">Coordinación del día</a></li>
+          <li><a href="#servicios">Producción integral</a></li>
+          <li><a href="#servicios">Destination wedding</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Cobertura</h5>
+        <ul>
+          <li><a href="#cobertura">Ciudad de México</a></li>
+          <li><a href="#cobertura">Riviera Maya</a></li>
+          <li><a href="#cobertura">San Miguel · Valle</a></li>
+          <li><a href="#cobertura">Mérida · Querétaro</a></li>
+          <li><a href="#cobertura">Guadalajara · MTY</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contacto</h5>
+        <ul>
+          <li><a href="https://instagram.com/ideacentral_bodas" target="_blank">Instagram</a></li>
+          <li><a href="https://www.bodas.com.mx/wedding-planner/idea-central--e130183" target="_blank">Bodas.com.mx</a></li>
+          <li><a href="#proceso">Proceso &amp; pagos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div class="foot-bot-left">Idea Central · © 2026</div>
+      <div class="foot-bot-right">Wedding Planners · HQ Ciudad de México · Operación Nacional</div>
+    </div>
+  </div>
+</footer>
+
+<a class="ig-float" href="https://instagram.com/ideacentral_bodas" target="_blank" aria-label="Instagram">
+  <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58 0 4.85.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.42-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.17-.42-.37-1.06-.42-2.23C2.17 15.58 2.16 15.2 2.16 12s0-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.71-2.13 1.38-.67.67-1.08 1.34-1.38 2.13-.3.76-.5 1.64-.56 2.91C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.71 1.46 1.38 2.13.67.67 1.34 1.08 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.3 1.46-.71 2.13-1.38.67-.67 1.08-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.3-.79-.71-1.46-1.38-2.13-.67-.67-1.34-1.08-2.13-1.38-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 100 12.32 6.16 6.16 0 000-12.32zm0 10.16a4 4 0 110-8 4 4 0 010 8zm6.41-10.4a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/></svg>
+</a>
+
+</body>
+</html>
